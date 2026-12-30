@@ -1,16 +1,25 @@
-## Hi there 👋
+# Jorge Valenzuela
 
-<!--
-**CodeJVG/CodeJVG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physics | Quantum Optics & Photonics
 
-Here are some ideas to get you started:
+My interests lie in light–matter interactions and their applications in quantum technologies, with an emphasis on theoretical modelling, numerical simulations, and the connection between theory and experiment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- Quantum optics and open quantum systems
+- Cavity and waveguide QED
+- Microwave–optical quantum transduction
+- Integrated quantum photonics
+
+
+
+## Research projects
+
+- [Quantum Optics Research Notebooks](https://github.com/CodeJVG/quantum-optics-research-notebooks)
+
+  Independent theoretical derivations, numerical
+  reproductions, and extensions of scientific literature.
+
+## Computational tools
+
+Python · Wolfram Mathematica · LaTeX
